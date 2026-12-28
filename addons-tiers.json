@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "addons": {
+  "Questie": {
+   "forever": {
+    "last": "12.23.0"
+   },
+   "era": {
+    "last": "12.23.0"
+   },
+   "tbc": {
+    "last": "12.23.0"
+   }
+  },
+  "Auctionator": {
+   "forever": {
+    "last": "361"
+   },
+   "era": {
+    "last": "361"
+   },
+   "tbc": {
+    "last": "361"
+   }
+  },
+  "GatherMate2": {
+   "forever": {
+    "last": "1.52.8"
+   },
+   "era": {
+    "last": "1.47.11-classic"
+   },
+   "tbc": {
+    "last": "1.47.11-classic"
+   }
+  },
+  "PoleSim Gear": {
+   "forever": {
+    "last": "1.1.1"
+   }
+  },
+  "EllesmereUI": {
+   "forever": {
+    "last": "10.2.6"
+   }
+  },
+  "Bagnon": {
+   "forever": {
+    "last": "12.1.20"
+   },
+   "era": {
+    "last": "12.1.20"
+   },
+   "tbc": {
+    "last": "12.1.20"
+   }
+  }
+ }
+}
