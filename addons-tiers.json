@@ -3,13 +3,13 @@
  "addons": {
   "Questie": {
    "forever": {
-    "last": "12.23.0"
+    "last": "12.23.1"
    },
    "era": {
-    "last": "12.23.0"
+    "last": "12.23.1"
    },
    "tbc": {
-    "last": "12.23.0"
+    "last": "12.23.1"
    }
   },
   "Auctionator": {
@@ -41,7 +41,7 @@
   },
   "EllesmereUI": {
    "forever": {
-    "last": "10.2.8"
+    "last": "10.2.9"
    }
   },
   "Bagnon": {
